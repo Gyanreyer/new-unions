@@ -111,5 +111,15 @@ export const CORE_COLLECTION_CONFIG: ProductSectionConfig = {
       alt: "Model in a sleeveless bridal jumpsuit with a sparkling lace bodice",
       caption: "A lace bridal jumpsuit? This one has just the right amount of sparkle.",
     },
+    {
+      src: "/img/core/AllOverLaceDress_withDetachablesleeves.jpg",
+      alt: "Model in a fitted gown with a plunging neckline, covered in leafy lace over a champagne underlay, with sheer detachable lace sleeves and a long lace-trimmed veil",
+      caption: "This lace dress with a sparkle champagne underlay will steal the show. We also love the detachable sleeves.",
+    },
+    {
+      src: "/img/core/ArchedNeckLacedress.jpg",
+      alt: "Model in a strapless lace fit and flare gown with an arched neckline, a sheer boned corset bodice, and long sheer lace gloves",
+      caption: "This arched neckline lace corset dress is a new take on a classic silhouette.",
+    }
   ],
 };
