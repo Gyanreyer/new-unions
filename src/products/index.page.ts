@@ -53,7 +53,7 @@ const structuredData: PageStructuredData = {
 
 export const config = {
   // UPDATEME: make sure to bump this date when this page's content meaningfully changes
-  lastmod: "2026-11-13",
+  lastmod: "2026-12-12",
 };
 
 const ProductsPage: YetiPageComponent = ({ page }) => html`
