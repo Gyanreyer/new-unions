@@ -16,6 +16,11 @@ export const PALOMA_BLANCA_AND_MIKAELLA_CONFIG: ProductSectionConfig = {
   },
   images: [
     {
+      src: "/img/paloma-mikaella/MikaellaStyleM2536_Jacquard_ALine.webp",
+      alt: "Model in a strapless jacquard A-line gown with a ruched neckline, a subtle basque waist, and a full skirt woven with a tonal floral pattern",
+      caption: html`<strong>Mikaella 2536</strong> is a stunning Jacquard A Line gown. With a subtle basque waist detail, ruched neckline, and a detachable bow on the back, you will quickly fall in love.`,
+    },
+    {
       src: "/img/paloma-mikaella/PalomaStyle_P5232_PaintedLace-Ballgown.webp",
       alt: "Model in a strapless A-line gown with a plunging neckline and a jeweled waist",
       caption: html`<strong>Paloma 5232</strong> is a duchesse satin and hand painted lace A-line gown with a strapless plunging neckline.`,
